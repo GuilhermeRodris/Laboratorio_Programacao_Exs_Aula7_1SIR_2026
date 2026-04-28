@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Ex4 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int valor1, valor2, valor3, valormenor = 0;
+        int valor1, valor2, valor3, valormenor = 0, checar = 1;
 
         System.out.print("Digite o primeiro valor: ");
         valor1 = sc.nextInt();
@@ -18,11 +18,11 @@ public class Ex4 {
             valormenor = valor2;
         }else if (valor3 < valor1 && valor3 < valor2) {
             valormenor = valor3;
-        } else if (valor1 == valor2 || valor1 == valor3 || valor2 == valor3) {
-            valormenor = 0;
+        } else{
+            checar = 0;
         }
 
-        if (valormenor == 0){
+        if (checar == 0){
             System.out.println("impossível determinar, valores iguais encontrados");
         }else {
             System.out.println("O menor valor é: " + valormenor);

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Ex3 {
+public class  Ex3 {
     public static void main(String[] args) {
         double a, b, c, x1, x2, delta;
         Scanner sc = new Scanner(System.in);
